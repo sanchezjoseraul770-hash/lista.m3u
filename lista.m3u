@@ -28,8 +28,8 @@ http://157.100.9.51:8000/play/a1td
 http://181.224.255.210:8001/play/a0rf/index.m3u8?hls
 
 
-#EXTINF:-1 tvg-id="Space.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",Space HD [Opc.2]
-http://190.108.83.69:8000/play/a04e/index.m3u8
+#EXTINF:-1 tvg-id="Space.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",Space HD [Opc.3]
+http://45.130.161.15:8000/play/a04l/index.m3u8
 
 
 
