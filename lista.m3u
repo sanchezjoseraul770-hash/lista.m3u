@@ -27,17 +27,6 @@ https://edge.essastream.com/codigotv/index.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/208138.png?1785464177",MAXC TV
-https://live20.bozztv.com/giatvplayout7/giatv-208138/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/209163.png?1785464337",MAX2 TV
-https://live20.bozztv.com/giatvplayout7/giatv-209163/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/208817.png?1785464695",MAXC Family TV
-https://live20.bozztv.com/giatvplayout7/giatv-208817/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/208138.png?1785464177",MAXC Comedy TV
-https://live20.bozztv.com/giatvplayout7/giatv-208730/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DP6HmDV.png",Imagen Universal 
 https://imagenuniversaltv.net:3771/live/iutvlive.m3u8
