@@ -5,7 +5,7 @@
 http://200.59.191.177:8000/play/a00m/index.m3u8?hls
 
 #EXTINF:-1 group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",TNT
-http://205.235.6.29:8000/play/a0yr/index.m3u8?hls
+http://205.235.6.29:8000/play/a0yr/index.m3u8?hlS
 
 
 #EXTINF:-1 tvg-logo="https://static.elektamedia.com/ch/entf.png" group-title="Cine / Películas",ENT FAMYLY
